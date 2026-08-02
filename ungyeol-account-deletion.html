@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="운결 계정과 연결 데이터 삭제 방법을 안내합니다.">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <meta property="og:title" content="운결 계정 및 데이터 삭제">
+    <meta property="og:description" content="앱 또는 이메일로 운결 계정과 데이터를 삭제하는 방법입니다.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://cslovexp.github.io/ungyeol/ungyeol-account-deletion.html">
+    <link rel="canonical" href="https://cslovexp.github.io/ungyeol/ungyeol-account-deletion.html">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <title>계정 및 데이터 삭제 | 운결</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 바로가기</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="index.html" aria-label="운결 정책 홈">
+          <span class="brand-ring" aria-hidden="true"></span>
+          <span>운결</span>
+        </a>
+        <nav class="site-nav" aria-label="주요 메뉴">
+          <a href="ungyeol-privacy.html">개인정보처리방침</a>
+          <a href="ungyeol-account-deletion.html" aria-current="page">계정 삭제</a>
+          <a href="ungyeol-support.html">고객지원</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="document-hero">
+        <div class="hero-inner">
+          <div>
+            <p class="eyebrow">운결</p>
+            <h1>계정 및 데이터 삭제</h1>
+            <p class="document-summary">앱에서 직접 탈퇴하거나, 앱을 이용할 수 없는 경우 이메일로 삭제를 요청할 수 있습니다.</p>
+          </div>
+          <aside class="hero-meta" aria-label="삭제 안내 정보">
+            <p><strong>앱</strong> 운결</p>
+            <p><strong>앱 식별자</strong> com.cslovexp.ungyeol</p>
+            <p><strong>운영자</strong> 황민호</p>
+          </aside>
+        </div>
+      </header>
+
+      <div class="page-shell">
+        <nav class="toc" aria-label="문서 목차">
+          <strong>목차</strong>
+          <a href="#in-app">앱에서 직접 삭제</a>
+          <a href="#email">이메일로 요청</a>
+          <a href="#deleted">삭제되는 정보</a>
+          <a href="#local">기기 데이터</a>
+          <a href="#guest">게스트 데이터</a>
+        </nav>
+
+        <article class="document">
+          <section id="in-app">
+            <h2>1. 앱에서 직접 삭제하기</h2>
+            <ol>
+              <li>운결 앱을 열고 로그인합니다.</li>
+              <li>하단 메뉴에서 <strong>마이</strong>를 선택합니다.</li>
+              <li><strong>회원 탈퇴</strong>를 선택합니다.</li>
+              <li>삭제 범위를 확인한 뒤 회원 탈퇴를 확정합니다.</li>
+            </ol>
+            <div class="info-panel">
+              <p>회원 탈퇴가 완료되면 Supabase 계정, 원격 출생정보와 선택 기록, 현재 기기의 앱 데이터와 예약 알림을 함께 삭제합니다. 삭제는 되돌릴 수 없습니다.</p>
+            </div>
+          </section>
+
+          <section id="email">
+            <h2>2. 앱을 이용할 수 없을 때</h2>
+            <p>아래 이메일로 운결 계정 삭제를 요청해 주세요. 앱을 다시 설치하거나 앱 안으로 이동하지 않아도 요청할 수 있습니다.</p>
+            <div class="action-panel">
+              <p><strong>받는 사람</strong> cslovexp@gmail.com</p>
+              <p><strong>메일 제목</strong> 운결 계정 삭제 요청</p>
+              <a class="button-link" href="mailto:cslovexp@gmail.com?subject=%EC%9A%B4%EA%B2%B0%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">삭제 요청 이메일 작성</a>
+            </div>
+            <p>메일에는 계정에 연결된 이메일 주소와 사용한 로그인 제공자(Apple, Google 또는 카카오), 계정 삭제 의사를 적어 주세요. Apple 이메일 가리기를 사용했다면 계정에 연결된 비공개 릴레이 이메일을 알려 주세요.</p>
+            <p>운영자는 본인 확인에 필요한 최소한의 절차와 예상 처리 시점을 회신합니다. 비밀번호, 일회용 인증 코드, 출생정보나 메모 원문은 요청하지 않습니다.</p>
+          </section>
+
+          <section id="deleted">
+            <h2>3. 삭제되는 계정 데이터</h2>
+            <ul>
+              <li>Supabase Auth 사용자 계정과 활성 세션</li>
+              <li>이름 또는 별명, 생년월일, 출생 시각·성별·도시·달력·시간대</li>
+              <li>오늘의 선택, 실행 예정 시각, 결과, 기분과 메모</li>
+              <li>선택 당시 운세 스냅샷과 계정에 연결된 동기화 상태</li>
+            </ul>
+            <p>법령상 별도 보존 의무가 있는 정보가 생기는 경우 보존 사유와 기간을 안내하고 해당 기간이 끝난 뒤 삭제합니다.</p>
+          </section>
+
+          <section id="local">
+            <h2>4. 기기에 남아 있는 데이터</h2>
+            <p>이메일로 처리하는 외부 삭제 요청은 서버에 저장된 계정 데이터만 원격으로 삭제할 수 있습니다. 사용자의 기기에 남아 있는 로컬 데이터는 운영자가 원격으로 접근하거나 삭제할 수 없습니다.</p>
+            <p>기기 데이터를 제거하려면 앱의 <strong>기기에 저장된 데이터 삭제</strong>를 사용하거나 운영체제에서 운결 앱 데이터를 삭제 또는 앱을 제거해 주세요.</p>
+          </section>
+
+          <section id="guest">
+            <h2>5. 로그인하지 않은 게스트 사용자</h2>
+            <p>게스트 사용자의 출생정보와 기록은 기기에만 저장되므로 삭제할 서버 계정이 없습니다. 앱의 기기 데이터 삭제 기능을 사용하거나 운영체제에서 앱 데이터를 제거해 주세요.</p>
+            <p>삭제 범위에 관한 문의는 <a href="mailto:cslovexp@gmail.com">cslovexp@gmail.com</a>으로 보낼 수 있습니다.</p>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>© 2026 황민호. 운결.</p>
+        <p><a href="ungyeol-privacy.html">개인정보처리방침</a> | <a href="ungyeol-support.html">고객지원</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
